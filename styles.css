@@ -323,6 +323,30 @@ a {
 }
 
 /* ==========================================================================
+   GALLERY
+   ========================================================================== */
+
+.gallery {
+  background: var(--white);
+  padding: 120px 0;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.gallery__item {
+  background: var(--gray-light);
+  border: 1px solid var(--gray-mid);
+  aspect-ratio: 4 / 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
    TESTIMONIAL
    ========================================================================== */
 
@@ -330,6 +354,7 @@ a {
   background: var(--white);
   padding: 140px 0;
   text-align: center;
+  border-top: 1px solid var(--gray-mid);
 }
 
 .testimonial__quote {
@@ -579,6 +604,11 @@ a {
     max-width: 560px;
   }
 
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
   .about__inner {
     grid-template-columns: 1fr;
     gap: 56px;
@@ -608,6 +638,7 @@ a {
 
   .services,
   .about,
+  .gallery,
   .contact {
     padding: 88px 0;
   }
